@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Learn HTML, CSS & JS</title>
+  <!-- 1. Connect the CSS file -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- A card container -->
+  <main class="card">
+    <h1 id="greeting">Hello, Developer!</h1>
+    <p class="subtitle">Change your name or click the button below to see JavaScript in action.</p>
+
+    <!-- Input section -->
+    <div class="input-group">
+      <input type="text" id="nameInput" placeholder="Type your name..." />
+      <button id="updateBtn">Update Name</button>
+    </div>
+
+    <!-- Counter section -->
+    <div class="counter-box">
+      <p>Button Clicks: <strong id="countDisplay">0</strong></p>
+      <button id="countBtn" class="primary-btn">+1 Click</button>
+      <button id="resetBtn" class="secondary-btn">Reset</button>
+    </div>
+  </main>
+
+  <!-- 2. Connect the JavaScript file right before closing body -->
+  <script src="app.js"></script>
+</body>
+</html>
